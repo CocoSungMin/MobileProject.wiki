@@ -8,5 +8,5 @@ E-mail : osw970325@naver.com
 3. Lee SungMin (Gachon University Department of Software)
 E-mail : jm970326@naver.com
 4. Lee SooBin (Gachon University Department of Software)
-E-mail : 
+E-mail : eoskan71@gmail.com
 
