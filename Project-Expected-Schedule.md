@@ -9,5 +9,4 @@ May 22th ~ May 31th : MidTerm exam
 June 1st ~ Jun 12th : Make Login Function and Grouping Functions
 June 13th ~. June 19th : Finish Project and Prepare for Final Presentation
 
-Wrote by Team 
 
