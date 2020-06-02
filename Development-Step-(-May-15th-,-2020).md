@@ -8,3 +8,4 @@ Lee SungMin :
 - Add PopUp for selecting Date at Create Schedule Section
 - Synchronized with Firebase DB to upload Data
 - Apply Primary key in DB for UserID to distinguish specific user's Data
+- Success to load Data from DB
